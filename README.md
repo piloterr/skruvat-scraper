@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Skruvat Product API](#skruvat-product-api) | `/v2/skruvat/product` | 2 | One Skruvat product. query is the product URL, or a path when region is se, no, dk, or fi. The object is flat and uses the same fields as a search result. Prices stay in the shop currency. |
-| [Skruvat Search API](#skruvat-search-api) | `/v2/skruvat/search` | 2 | Car parts search on Skruvat. query is a keyword such as oljefilter, or a search URL. region is se, no, dk, or fi. page starts at 1. Prices stay in the shop currency. |
+| [Skruvat Product API](#skruvat-product-api) | `/v2/skruvat/product` | 200 | One Skruvat product. query is the product URL, or a path when region is se, no, dk, or fi. The object is flat and uses the same fields as a search result. Prices stay in the shop currency. |
+| [Skruvat Search API](#skruvat-search-api) | `/v2/skruvat/search` | 200 | Car parts search on Skruvat. query is a keyword such as oljefilter, or a search URL. region is se, no, dk, or fi. page starts at 1. Prices stay in the shop currency. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 One Skruvat product. query is the product URL, or a path when region is se, no, dk, or fi. The object is flat and uses the same fields as a search result. Prices stay in the shop currency.
 
-`GET | POST https://api.piloterr.com/v2/skruvat/product` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/skruvat/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -160,7 +160,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Car parts search on Skruvat. query is a keyword such as oljefilter, or a search URL. region is se, no, dk, or fi. page starts at 1. Prices stay in the shop currency.
 
-`GET | POST https://api.piloterr.com/v2/skruvat/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/skruvat/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -337,7 +337,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/skruvat/product` **2**, `/v2/skruvat/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/skruvat/product` **200**, `/v2/skruvat/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Skruvat API return?
 
